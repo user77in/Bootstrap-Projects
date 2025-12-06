@@ -1,0 +1,45 @@
+<div class="container">
+  <img src="img1.jpg" class="float-img" id="img1" />
+  <img src="img2.jpg" class="float-img" id="img2" />
+</div>
+<style>
+    body, html {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #111;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.float-img {
+  position: absolute;
+  width: 200px;
+  transition: transform 0.15s ease-out;
+}
+
+</style>
+<script>
+    // Movement strength (px)
+const moveRange = 40;
+
+function applyOppositeMovement(event) {
+    const x = event.clientX / window.innerWidth - 0.5;
+    const y = event.clientY / window.innerHeight - 0.5;
+
+    // Opposite direction movement
+    const moveX = -x * moveRange;
+    const moveY = -y * moveRange;
+
+    document.querySelectorAll(".float-img").forEach(img => {
+        img.style.transform = `translate(${moveX}px, ${moveY}px)`;
+    });
+}
+
+document.addEventListener("mousemove", applyOppositeMovement);
+
+</script>

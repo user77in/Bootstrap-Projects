@@ -1,0 +1,339 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  overflow-x: hidden;
+}
+.bg-red {
+  background-color: #e50916;
+}
+
+.logo img {
+  height: 50px;
+}
+.active {
+  color: #e50916 !important;
+}
+
+.nav-item a {
+  font-weight: 600 !important;
+  font-size: 14px !important;
+}
+.nav-item a:hover {
+  color: #e50916 !important;
+}
+.cst-padding {
+  padding: 7.25rem 0 0 0;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' stroke='white'><path stroke-linecap='' stroke-width='3' d='M4 7h22M4 15h22M4 23h22'/></svg>") !important;
+}
+
+.header {
+  background: rgba(0, 0, 0, 0.3);
+}
+.home-section {
+  background: url(./assets/images/high-angle-gaming-controllers-arrangement.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  background-attachment: fixed;
+}
+.home-section::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+.home-section > * {
+  position: relative;
+  z-index: 99;
+}
+.hero img {
+  height: 6rem;
+}
+.hero-heading {
+  font-size: 3.25rem;
+}
+.hero-images .main-image img {
+  height: 564px;
+}
+
+.moving-images {
+  position: relative;
+}
+.moving-images img {
+  position: absolute;
+  top: -42rem;
+  height: 250px;
+}
+.moving-images .first {
+  left: 0;
+  left: -10.5rem;
+}
+.moving-images .second {
+  right: 0;
+  right: -10.5rem;
+}
+.moving-images .third {
+  top: -20rem;
+  left: -5.5rem;
+}
+.moving-images .fourth {
+  top: -20rem;
+  right: -20.5rem;
+}
+.move-img {
+  transition: transform 0.15s ease-out;
+}
+
+.transparent-image img {
+  height: 100vh;
+  width: 100%;
+}
+
+.slider-container {
+  cursor: grab;
+  width: 100%;
+  overflow: hidden;
+}
+.slider-track {
+  display: flex;
+  transition: transform 0.3s ease;
+}
+
+.variant-section {
+  background-color: #161616;
+}
+.demo-img {
+  transition: all 0.5s ease-in-out;
+}
+
+.demo-img:hover {
+  transform: translateY(-1rem);
+}
+
+.pages-section {
+  background-color: #221f1f;
+}
+
+.feature-icons {
+  font-size: 4rem;
+}
+
+.border-right {
+  border-right: 0.1px solid rgba(255, 255, 255, 0.1);
+}
+
+.theme-info-section {
+  background-color: #221f1f;
+}
+
+.blog-section {
+  background-color: #161616;
+}
+.blog-images {
+  position: relative;
+}
+.blog-images img {
+  box-shadow: 0px 0px 30px 0px #221f1f;
+}
+.blog-img-3 {
+  position: absolute;
+  top: 4rem;
+  left: 3rem;
+}
+
+.features-icon-section {
+  background-color: #161616;
+}
+
+.f-icon-box {
+  background-color: #221f1f;
+}
+
+.footer {
+  background: url(./assets/images/high-angle-gaming-controllers-arrangement.jpg);
+  position: relative;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(224, 12, 22, 0.95);
+}
+footer > * {
+  position: relative;
+  z-index: 99;
+}
+.footer h1 {
+  font-size: 3rem;
+}
+.cart-btn {
+  background-color: #fff;
+  color: #161616;
+  font-size: 1rem;
+  transition: all 0.5s ease-in-out;
+}
+.cart-btn:hover {
+  background-color: #fff;
+  color: #e50916;
+  i {
+    color: #e50916;
+  }
+}
+.cart-btn i {
+  transition: all 0.5s ease-in-out;
+  color: #161616;
+}
+
+@media screen and (max-width: 1024px) {
+  html {
+    overflow-x: hidden;
+  }
+  .cst-padding {
+    padding: 4.25rem 0 0 0;
+  }
+  h1 {
+    font-size: 2rem !important;
+  }
+  h2 {
+    font-size: 1.5rem !important;
+  }
+  .hero-images .main-image img {
+    height: 300px;
+    margin-top: 6rem;
+  }
+  .hero-btns button {
+    font-size: 12px;
+  }
+  .moving-images img {
+    top: -31rem;
+    height: 170px;
+  }
+  .moving-images .first {
+    left: -2rem;
+  }
+  .moving-images .second {
+    right: -2rem;
+  }
+  .moving-images .third {
+    top: -9.2rem;
+    left: 0rem;
+    height: 150px;
+  }
+  .moving-images .fourth {
+    top: -11.5rem;
+    right: -12.5rem;
+  }
+  .transparent-image {
+    height: 0;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .cst-padding {
+    padding: 1.25rem 0 0 0;
+  }
+  .hero img {
+    height: 3rem;
+  }
+  .hero-images .main-image img {
+    height: 200px;
+    margin-top: 1rem;
+  }
+  .hero-btns button {
+    font-size: 12px;
+  }
+  /* moving images  */
+  .moving-images {
+    position: relative;
+  }
+  .moving-images img {
+    position: absolute;
+    top: -20rem;
+    height: 100px;
+  }
+  .moving-images .first {
+    left: 0;
+    left: 0rem;
+  }
+  .moving-images .second {
+    right: 0;
+    right: 0.5rem;
+  }
+  .moving-images .third {
+    top: -7.5rem;
+    left: 0rem;
+    height: 120px;
+  }
+  .moving-images .fourth {
+    top: -7.2rem;
+    right: -5.5rem;
+  }
+
+  .border-right {
+    border-bottom: 0.1px solid rgba(255, 255, 255, 0.2);
+  }
+}
+
+@media screen and (max-width: 576px) {
+  h1 {
+    font-size: 1.5rem !important;
+  }
+  h2 {
+    font-size: 1rem !important;
+  }
+  h5,
+  h6,
+  p {
+    font-size: 0.8rem !important;
+  }
+  .hero-images .main-image img {
+    height: 200px;
+    margin-top: 0;
+  }
+  .hero-btns button {
+    font-size: 10px;
+  }
+  /* moving images  */
+  .moving-images {
+    position: relative;
+  }
+  .moving-images img {
+    position: absolute;
+    top: -18rem;
+    height: 80px;
+  }
+  .moving-images .first {
+    left: 0;
+    left: 0rem;
+  }
+  .moving-images .second {
+    right: 0;
+    right: 0.5rem;
+  }
+  .moving-images .third {
+    top: -6.2rem;
+    left: 0rem;
+    height: 100px;
+  }
+  .moving-images .fourth {
+    top: -6.2rem;
+    right: -4.5rem;
+  }
+}

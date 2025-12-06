@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+ul> li > a{
+    color: #333;
+    font-size: 1rem;
+}
+ul > li > a:hover{
+    color: #0A84FF;
+}
+.active{
+    color: #0A84FF !important;
+}
+.nav-items li a:hover{
+    color: #0A84FF !important;
+}
+hr{
+    border: 1px solid white;
+}
+
+.hero-section{
+    background: url(assets/images/home-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.hero-section::before{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 2;
+}
+.hero-section > *{
+    position: relative;
+    z-index: 99;
+}
+
+.cst-padding{
+    padding: 12rem 0;
+}
+
+.hero-heading{
+    font-size: 3rem;
+}
+
+.appoint-heading{
+    position: relative;
+}
+.appoint-heading::before{
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 0;
+    height: 2px;
+    width: 2rem;
+    background: #0A84FF;
+}
+
+.about-heading{
+    font-size: 3rem;
+    color: #0F3142;
+}
+
+.about-subheading{
+    color: #0F3142;
+}
+.advancement-heading{
+    font-size: 3rem;
+}
+
+.meet-professionals-heading{
+    color:#0F3142;
+    font-size: 3rem;
+}
+.testimonials-heading{
+    font-size: 3rem;
+}
+.stars i{
+    color: #F5BB24;
+}
+
+.help-section{
+    background: url(./assets/images/footer-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+.help-section::before{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0,0,0,0.8);
+    z-index: 2;
+}
+.help-section > *{
+    position: relative;
+    z-index: 99;
+}
+
+.toggle-nav{
+    background-color: #0A84FF;
+}
+@media screen and (max-width: 768px) {
+    h1{
+        font-size: 2rem !important;
+    }
+    h2{
+        font-size: 1.5rem !important;
+    }
+    .cst-padding{
+        padding: 6rem 0;
+    }
+}
