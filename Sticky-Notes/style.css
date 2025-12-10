@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container{
+    width: 90%;
+    margin: 2rem auto;
+    /* border: 1px solid black ; */
+    padding: 2rem 1rem;
+}
+.heading{
+    text-align: center;
+}
+.form{
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.form input{
+    flex: 1;
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+#title{
+    flex: 1;
+
+}
+#content{
+    flex: 4;
+}
+#submitNote{
+    flex: 1;
+    background-color: black;
+    border: none;
+    color: #fff;
+}
+
+#notesContainer{
+    display: flex;
+}

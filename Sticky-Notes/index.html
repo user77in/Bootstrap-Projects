@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes - App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1 class="heading">Notes App</h1>
+        <form action="" id="formSubmit" class="form">
+          <input type="text" id="title" placeholder="Title" />
+          <input type="text" id="content" placeholder="Content" />
+          <input type="submit" id="submitNote" />
+        </form>
+      </header>
+      <div id="notesContainer">
+        <div class="note">
+          <div class="note-header">
+            <h2 class="note-title">Title</h2>
+            <i class="fa-solid fa-trash-can"></i>
+          </div>
+          <p class="note-content">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Commodi
+            vel minus enim est, modi nobis.
+          </p>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
